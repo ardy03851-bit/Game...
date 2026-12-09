@@ -7,6 +7,9 @@ export default defineConfig({
   server: {
     host: true,
     port: 5173,
+    // Allow the preview proxy (and anything on the local network) to load
+    // the dev server.
+    allowedHosts: true,
   },
   build: {
     outDir: 'docs',
