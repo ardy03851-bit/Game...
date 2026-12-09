@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#05050c" />
+    <meta name="description" content="VET - a small ASCII platformer rendered by a custom WebGL ASCII engine." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>VET</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" aria-label="VET game viewport"></canvas>
+
+      <div id="touch-controls" class="touch-controls" aria-hidden="true">
+        <div class="pad pad-left">
+          <button class="btn" type="button" data-action="left" aria-label="Move left">
+            &lt;
+          </button>
+          <button class="btn" type="button" data-action="right" aria-label="Move right">
+            &gt;
+          </button>
+        </div>
+        <div class="pad pad-right">
+          <button class="btn btn-jump" type="button" data-action="jump" aria-label="Jump">
+            JUMP
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <noscript>
+      <p style="color: #a4a4c8; font-family: monospace; padding: 2rem">
+        VET needs JavaScript and WebGL to run.
+      </p>
+    </noscript>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
